@@ -1,50 +1,50 @@
 {
- "updated": "2027-01-01 11:53",
- "city_pub": "2027-01-01 12:00",
+ "updated": "2027-01-01 21:01",
+ "city_pub": "2027-01-01 20:00",
  "districts": [
   {
    "n": "万州区",
    "st": "万州",
-   "t": 7.1,
-   "feel": 4.1,
-   "hum": 76.0,
+   "t": 6.1,
+   "feel": 2.4,
+   "hum": 71.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
    "wind_p": "3级",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
      "day_t": "8",
-     "night_info": "多云",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "西风",
+     "wind_p": "微风"
+    },
+    {
+     "date": "2027-01-03",
+     "day_info": "多云",
+     "day_t": "9",
+     "night_info": "阴",
      "night_t": "6",
      "wind_d": "南风",
      "wind_p": "微风"
     },
     {
-     "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "10",
-     "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西南风",
-     "wind_p": "微风"
-    },
-    {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -52,7 +52,7 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
+     "day_info": "阴",
      "day_t": "10",
      "night_info": "多云",
      "night_t": "5",
@@ -82,31 +82,31 @@
   {
    "n": "涪陵区",
    "st": "涪陵",
-   "t": 7.9,
-   "feel": 6.7,
-   "hum": 98.0,
+   "t": 8.2,
+   "feel": 6.4,
+   "hum": 61.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西北风",
+   "wind_d": "东南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "7",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "night_t": "6",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "8",
-     "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
@@ -114,8 +114,8 @@
      "day_info": "多云",
      "day_t": "11",
      "night_info": "小雨",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_t": "6",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
@@ -159,23 +159,23 @@
   {
    "n": "渝中区",
    "st": "重庆",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -191,7 +191,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -216,7 +216,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -236,23 +236,23 @@
   {
    "n": "大渡口区",
    "st": "重庆",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -268,7 +268,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -293,7 +293,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -313,23 +313,23 @@
   {
    "n": "江北区",
    "st": "重庆",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -345,7 +345,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -370,7 +370,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -390,23 +390,23 @@
   {
    "n": "沙坪坝区",
    "st": "沙坪坝",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -422,7 +422,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -447,7 +447,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -467,23 +467,23 @@
   {
    "n": "九龙坡区",
    "st": "重庆",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -499,7 +499,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -524,7 +524,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -544,23 +544,23 @@
   {
    "n": "南岸区",
    "st": "重庆",
-   "t": 8.6,
-   "feel": 7.7,
-   "hum": 93.0,
+   "t": 7.8,
+   "feel": 7.0,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -576,7 +576,7 @@
      "day_info": "多云",
      "day_t": "12",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -601,7 +601,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -621,28 +621,28 @@
   {
    "n": "北碚区",
    "st": "北碚",
-   "t": 8.6,
-   "feel": 8.5,
-   "hum": 94.0,
+   "t": 7.4,
+   "feel": 6.8,
+   "hum": 95.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": null,
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "多云",
      "night_t": "4",
      "wind_d": "西南风",
@@ -651,9 +651,9 @@
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "12",
+     "day_t": "11",
      "night_info": "阴",
-     "night_t": "4",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -661,7 +661,7 @@
      "date": "2027-01-04",
      "day_info": "阴",
      "day_t": "10",
-     "night_info": "阴",
+     "night_info": "小雨",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -698,40 +698,40 @@
   {
    "n": "綦江区",
    "st": "綦江",
-   "t": 7.4,
-   "feel": 6.7,
-   "hum": 99.0,
+   "t": 7.7,
+   "feel": 4.7,
+   "hum": 62.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
+   "wind_d": "西南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "7",
-     "night_info": "阴",
+     "day_t": "8",
+     "night_info": "小雨",
      "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "多云",
-     "day_t": "12",
+     "day_info": "阴",
+     "day_t": "11",
      "night_info": "小雨",
-     "night_t": "3",
-     "wind_d": "西风",
+     "night_t": "5",
+     "wind_d": "南风",
      "wind_p": "微风"
     },
     {
@@ -740,7 +740,7 @@
      "day_t": "8",
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "西南风",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
@@ -754,7 +754,7 @@
     },
     {
      "date": "2027-01-06",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "8",
      "night_info": "多云",
      "night_t": "4",
@@ -775,23 +775,23 @@
   {
    "n": "大足区",
    "st": "大足",
-   "t": 7.7,
-   "feel": 6.8,
-   "hum": 72.0,
+   "t": 5.9,
+   "feel": 4.0,
+   "hum": 90.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "6",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "night_t": "5",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -799,30 +799,30 @@
      "day_t": "7",
      "night_info": "多云",
      "night_t": "5",
-     "wind_d": "西南风",
+     "wind_d": "东风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
      "day_t": "9",
-     "night_info": "多云",
-     "night_t": "3",
-     "wind_d": "西风",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "东南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "多云",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "6",
-     "wind_d": "西风",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-05",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "8",
      "night_info": "小雨",
      "night_t": "6",
@@ -832,7 +832,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "7",
+     "day_t": "8",
      "night_info": "阴",
      "night_t": "5",
      "wind_d": "西南风",
@@ -852,28 +852,28 @@
   {
    "n": "渝北区",
    "st": "两江新区",
-   "t": 6.8,
-   "feel": 5.7,
+   "t": 6.6,
+   "feel": 5.6,
    "hum": 100.0,
    "info": "小雨",
-   "rain": 0.5,
-   "wind_d": "西南风",
+   "rain": 0.1,
+   "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "6",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "night_t": "5",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "7",
+     "day_t": "8",
      "night_info": "多云",
      "night_t": "5",
      "wind_d": "西南风",
@@ -882,19 +882,19 @@
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "10",
+     "day_t": "9",
      "night_info": "小雨",
-     "night_t": "4",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "小雨",
-     "night_t": "6",
-     "wind_d": "西南风",
+     "night_t": "5",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
@@ -929,40 +929,40 @@
   {
    "n": "巴南区",
    "st": "巴南",
-   "t": 6.6,
-   "feel": 5.9,
+   "t": 6.2,
+   "feel": 4.5,
    "hum": 100.0,
-   "info": "小雨",
-   "rain": 0.3,
-   "wind_d": "西南风",
+   "info": null,
+   "rain": 0.0,
+   "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "6",
+     "day_t": "8",
      "night_info": "阴",
-     "night_t": "4",
+     "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "10",
+     "day_t": "9",
      "night_info": "小雨",
-     "night_t": "3",
-     "wind_d": "西风",
+     "night_t": "5",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
@@ -985,8 +985,8 @@
     },
     {
      "date": "2027-01-06",
-     "day_info": "阴",
-     "day_t": "7",
+     "day_info": "小雨",
+     "day_t": "8",
      "night_info": "阴",
      "night_t": "4",
      "wind_d": "西南风",
@@ -997,7 +997,7 @@
      "day_info": "阴",
      "day_t": "10",
      "night_info": "阴",
-     "night_t": "4",
+     "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     }
@@ -1006,23 +1006,23 @@
   {
    "n": "黔江区",
    "st": "黔江",
-   "t": 4.8,
-   "feel": 2.0,
-   "hum": 54.0,
+   "t": 3.0,
+   "feel": -0.2,
+   "hum": 59.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "7",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "4",
-     "wind_d": "南风",
-     "wind_p": "微风"
+     "night_t": "2",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -1030,7 +1030,7 @@
      "day_t": "5",
      "night_info": "阴",
      "night_t": "3",
-     "wind_d": "西南风",
+     "wind_d": "东风",
      "wind_p": "微风"
     },
     {
@@ -1038,14 +1038,14 @@
      "day_info": "多云",
      "day_t": "8",
      "night_info": "小雨",
-     "night_t": "2",
+     "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "7",
+     "day_t": "6",
      "night_info": "阴",
      "night_t": "3",
      "wind_d": "西南风",
@@ -1083,39 +1083,39 @@
   {
    "n": "长寿区",
    "st": "长寿",
-   "t": 7.7,
-   "feel": 6.7,
-   "hum": 98.0,
-   "info": "中雨",
-   "rain": 1.6,
-   "wind_d": "西北风",
+   "t": 7.8,
+   "feel": 6.5,
+   "hum": 94.0,
+   "info": null,
+   "rain": 0.0,
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "7",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "night_t": "6",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "8",
-     "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
+     "day_t": "9",
      "night_info": "小雨",
-     "night_t": "5",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -1125,7 +1125,7 @@
      "day_t": "9",
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "西风",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
@@ -1160,46 +1160,46 @@
   {
    "n": "江津区",
    "st": "江津",
-   "t": 8.3,
-   "feel": 7.2,
-   "hum": 93.0,
+   "t": 7.6,
+   "feel": 6.7,
+   "hum": 87.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "11",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "8",
-     "night_info": "阴",
-     "night_t": "6",
+     "day_t": "9",
+     "night_info": "多云",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "12",
+     "day_t": "11",
      "night_info": "小雨",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_t": "7",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "多云",
-     "day_t": "10",
+     "day_t": "11",
      "night_info": "小雨",
      "night_t": "8",
      "wind_d": "西南风",
@@ -1217,7 +1217,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "9",
+     "day_t": "11",
      "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
@@ -1237,30 +1237,30 @@
   {
    "n": "合川区",
    "st": "合川",
-   "t": 7.9,
-   "feel": 6.3,
-   "hum": 86.0,
+   "t": 6.6,
+   "feel": 4.6,
+   "hum": 91.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "7",
+     "day_t": "8",
      "night_info": "多云",
-     "night_t": "5",
+     "night_t": "6",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -1268,16 +1268,16 @@
      "date": "2027-01-03",
      "day_info": "多云",
      "day_t": "11",
-     "night_info": "多云",
-     "night_t": "4",
+     "night_info": "阴",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "8",
-     "night_info": "阴",
+     "day_t": "9",
+     "night_info": "小雨",
      "night_t": "6",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -1294,7 +1294,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "阴",
      "night_t": "5",
      "wind_d": "西南风",
@@ -1314,47 +1314,47 @@
   {
    "n": "永川区",
    "st": "永川",
-   "t": 8.6,
-   "feel": 7.4,
+   "t": 7.2,
+   "feel": 6.2,
    "hum": 86.0,
-   "info": null,
-   "rain": 0.0,
-   "wind_d": "东南风",
+   "info": "小雨",
+   "rain": 0.1,
+   "wind_d": "西南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "8",
      "night_info": "多云",
-     "night_t": "5",
+     "night_t": "6",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
+     "day_t": "10",
      "night_info": "小雨",
-     "night_t": "4",
-     "wind_d": "西风",
+     "night_t": "6",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "多云",
-     "day_t": "10",
-     "night_info": "阴",
+     "day_t": "11",
+     "night_info": "小雨",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -1364,14 +1364,14 @@
      "day_info": "小雨",
      "day_t": "10",
      "night_info": "小雨",
-     "night_t": "7",
+     "night_t": "6",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "阴",
      "night_t": "6",
      "wind_d": "西南风",
@@ -1391,39 +1391,39 @@
   {
    "n": "南川区",
    "st": "南川",
-   "t": 7.5,
-   "feel": 6.9,
-   "hum": 89.0,
+   "t": 7.1,
+   "feel": 5.7,
+   "hum": 62.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "6",
-     "night_info": "阴",
+     "day_t": "7",
+     "night_info": "小雨",
      "night_t": "4",
-     "wind_d": "西南风",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
+     "day_t": "9",
      "night_info": "小雨",
-     "night_t": "4",
+     "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -1439,7 +1439,7 @@
     {
      "date": "2027-01-05",
      "day_info": "小雨",
-     "day_t": "7",
+     "day_t": "8",
      "night_info": "小雨",
      "night_t": "5",
      "wind_d": "西南风",
@@ -1468,23 +1468,23 @@
   {
    "n": "璧山区",
    "st": "璧山",
-   "t": 9.0,
-   "feel": 7.6,
-   "hum": 78.0,
+   "t": 7.1,
+   "feel": 5.9,
+   "hum": 89.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "11",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -1500,15 +1500,15 @@
      "day_info": "多云",
      "day_t": "11",
      "night_info": "小雨",
-     "night_t": "4",
-     "wind_d": "南风",
+     "night_t": "7",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "阴",
+     "day_info": "多云",
      "day_t": "10",
-     "night_info": "阴",
+     "night_info": "小雨",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -1525,7 +1525,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "8",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "6",
      "wind_d": "西南风",
@@ -1545,39 +1545,39 @@
   {
    "n": "铜梁区",
    "st": "铜梁",
-   "t": 8.4,
-   "feel": 6.7,
-   "hum": 88.0,
+   "t": 7.4,
+   "feel": 6.3,
+   "hum": 95.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_t": "4",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
-     "night_info": "多云",
-     "night_t": "4",
+     "day_t": "10",
+     "night_info": "阴",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -1602,7 +1602,7 @@
     {
      "date": "2027-01-06",
      "day_info": "小雨",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "阴",
      "night_t": "6",
      "wind_d": "南风",
@@ -1622,23 +1622,23 @@
   {
    "n": "潼南区",
    "st": "潼南",
-   "t": 7.3,
-   "feel": 5.3,
-   "hum": 72.0,
+   "t": 6.8,
+   "feel": 4.0,
+   "hum": 77.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
@@ -1646,22 +1646,22 @@
      "day_t": "8",
      "night_info": "多云",
      "night_t": "3",
-     "wind_d": "西南风",
+     "wind_d": "北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
      "day_t": "10",
-     "night_info": "多云",
-     "night_t": "3",
+     "night_info": "阴",
+     "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": "多云",
+     "day_t": "10",
      "night_info": "阴",
      "night_t": "6",
      "wind_d": "西南风",
@@ -1699,28 +1699,28 @@
   {
    "n": "荣昌区",
    "st": "荣昌",
-   "t": 9.6,
-   "feel": 8.8,
-   "hum": 77.0,
-   "info": null,
-   "rain": 0.0,
-   "wind_d": "南风",
+   "t": 7.1,
+   "feel": 6.3,
+   "hum": 96.0,
+   "info": "小雨",
+   "rain": 0.2,
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "11",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "8",
+     "day_t": "9",
      "night_info": "多云",
      "night_t": "4",
      "wind_d": "西南风",
@@ -1731,8 +1731,8 @@
      "day_info": "多云",
      "day_t": "11",
      "night_info": "阴",
-     "night_t": "4",
-     "wind_d": "西南风",
+     "night_t": "7",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
@@ -1746,7 +1746,7 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
+     "day_info": "小雨",
      "day_t": "10",
      "night_info": "小雨",
      "night_t": "7",
@@ -1776,39 +1776,39 @@
   {
    "n": "开州区",
    "st": "开州",
-   "t": 6.5,
-   "feel": 4.9,
-   "hum": 80.0,
+   "t": 5.2,
+   "feel": 4.2,
+   "hum": 83.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西北风",
+   "wind_d": null,
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "7",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "8",
+     "day_t": "7",
      "night_info": "多云",
-     "night_t": "4",
-     "wind_d": "南风",
+     "night_t": "5",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "10",
-     "night_info": "多云",
-     "night_t": "5",
+     "day_t": "9",
+     "night_info": "阴",
+     "night_t": "6",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -1853,38 +1853,38 @@
   {
    "n": "梁平区",
    "st": "梁平",
-   "t": 7.3,
-   "feel": 5.7,
-   "hum": 93.0,
+   "t": 6.1,
+   "feel": 4.4,
+   "hum": 83.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
      "day_t": "7",
-     "night_info": "多云",
-     "night_t": "3",
+     "night_info": "阴",
+     "night_t": "4",
      "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "10",
-     "night_info": "多云",
+     "day_info": "多云",
+     "day_t": "9",
+     "night_info": "阴",
      "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -1892,7 +1892,7 @@
     {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "9",
+     "day_t": "10",
      "night_info": "小雨",
      "night_t": "5",
      "wind_d": "西南风",
@@ -1900,7 +1900,7 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
+     "day_info": "小雨",
      "day_t": "8",
      "night_info": "多云",
      "night_t": "4",
@@ -1930,29 +1930,29 @@
   {
    "n": "武隆区",
    "st": "武隆",
-   "t": 8.9,
-   "feel": 5.1,
-   "hum": 61.0,
+   "t": 7.2,
+   "feel": 6.2,
+   "hum": 59.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
-   "wind_p": "3级",
-   "pub": "2027-01-01 11:20",
+   "wind_d": null,
+   "wind_p": "微风",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "9",
-     "night_info": "阴",
+     "night_info": "小雨",
      "night_t": "5",
      "wind_d": "西风",
      "wind_p": "微风"
@@ -1960,10 +1960,10 @@
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
+     "day_t": "10",
      "night_info": "小雨",
-     "night_t": "5",
-     "wind_d": "西风",
+     "night_t": "7",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
@@ -1972,14 +1972,14 @@
      "day_t": "9",
      "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "西风",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
-     "day_t": "7",
-     "night_info": "多云",
+     "day_info": "小雨",
+     "day_t": "8",
+     "night_info": "小雨",
      "night_t": "5",
      "wind_d": "西风",
      "wind_p": "微风"
@@ -2007,28 +2007,28 @@
   {
    "n": "城口县",
    "st": "城口",
-   "t": 3.4,
-   "feel": 0.8,
-   "hum": 53.0,
+   "t": 1.9,
+   "feel": -0.5,
+   "hum": 68.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "西南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "4",
-     "night_info": "小雨",
-     "night_t": "0",
-     "wind_d": "西南风",
-     "wind_p": "微风"
+     "day_info": null,
+     "day_t": null,
+     "night_info": "阴",
+     "night_t": "1",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "7",
+     "day_t": "6",
      "night_info": "多云",
      "night_t": "0",
      "wind_d": "西南风",
@@ -2037,15 +2037,15 @@
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "8",
-     "night_info": "多云",
-     "night_t": "0",
+     "day_t": "7",
+     "night_info": "阴",
+     "night_t": "1",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "阴",
+     "day_info": "多云",
      "day_t": "8",
      "night_info": "阴",
      "night_t": "0",
@@ -2084,45 +2084,45 @@
   {
    "n": "丰都县",
    "st": "丰都",
-   "t": 8.7,
-   "feel": 6.3,
-   "hum": 77.0,
+   "t": 8.3,
+   "feel": 5.9,
+   "hum": 51.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
-     "night_t": "7",
-     "wind_d": "西风",
-     "wind_p": "微风"
+     "night_t": "6",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "8",
-     "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西南风",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "西北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "11",
+     "day_info": "多云",
+     "day_t": "10",
      "night_info": "小雨",
-     "night_t": "5",
+     "night_t": "7",
      "wind_d": "南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "9",
      "night_info": "小雨",
      "night_t": "6",
@@ -2131,9 +2131,9 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "9",
-     "night_info": "多云",
+     "night_info": "小雨",
      "night_t": "7",
      "wind_d": "南风",
      "wind_p": "微风"
@@ -2161,56 +2161,56 @@
   {
    "n": "垫江县",
    "st": "垫江",
-   "t": 7.9,
-   "feel": 7.3,
-   "hum": 98.0,
-   "info": "小雨",
-   "rain": 0.6,
+   "t": 6.4,
+   "feel": 4.6,
+   "hum": 97.0,
+   "info": null,
+   "rain": 0.0,
    "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "小雨",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
      "day_t": "7",
-     "night_info": "多云",
-     "night_t": "3",
-     "wind_d": "西南风",
+     "night_info": "阴",
+     "night_t": "4",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "10",
+     "day_info": "多云",
+     "day_t": "9",
      "night_info": "阴",
-     "night_t": "4",
+     "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
      "day_info": "阴",
-     "day_t": "7",
+     "day_t": "8",
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "南风",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-05",
      "day_info": "小雨",
      "day_t": "8",
-     "night_info": "多云",
+     "night_info": "小雨",
      "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -2238,39 +2238,39 @@
   {
    "n": "忠县",
    "st": "忠县",
-   "t": 8.9,
-   "feel": 8.7,
-   "hum": 96.0,
+   "t": 8.5,
+   "feel": 7.3,
+   "hum": 81.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东北风",
+   "wind_d": "西北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "9",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "北风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "8",
-     "night_info": "多云",
+     "day_t": "9",
+     "night_info": "阴",
      "night_t": "6",
-     "wind_d": "西南风",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "11",
+     "day_info": "多云",
+     "day_t": "10",
      "night_info": "阴",
-     "night_t": "5",
+     "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -2285,9 +2285,9 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
+     "day_info": "小雨",
      "day_t": "9",
-     "night_info": "多云",
+     "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -2315,45 +2315,45 @@
   {
    "n": "云阳县",
    "st": "云阳",
-   "t": 9.9,
-   "feel": 6.4,
-   "hum": 47.0,
+   "t": 7.4,
+   "feel": 5.6,
+   "hum": 67.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
-   "wind_p": "3级",
-   "pub": "2027-01-01 11:20",
+   "wind_p": "微风",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "10",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
      "day_t": "10",
      "night_info": "多云",
-     "night_t": "6",
+     "night_t": "7",
      "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "12",
-     "night_info": "多云",
-     "night_t": "7",
+     "day_info": "多云",
+     "day_t": "11",
+     "night_info": "阴",
+     "night_t": "8",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "多云",
+     "day_info": "阴",
      "day_t": "11",
      "night_info": "阴",
      "night_t": "8",
@@ -2392,38 +2392,38 @@
   {
    "n": "奉节县",
    "st": "奉节",
-   "t": 9.3,
-   "feel": 3.8,
-   "hum": 45.0,
+   "t": 8.3,
+   "feel": 6.0,
+   "hum": 53.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东北风",
-   "wind_p": "4级",
-   "pub": "2027-01-01 11:20",
+   "wind_p": "微风",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "11",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "11",
+     "day_t": "10",
      "night_info": "多云",
-     "night_t": "6",
-     "wind_d": "南风",
+     "night_t": "7",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
      "day_t": "11",
-     "night_info": "多云",
+     "night_info": "阴",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -2469,30 +2469,30 @@
   {
    "n": "巫山县",
    "st": "巫山",
-   "t": 5.3,
-   "feel": 0.3,
-   "hum": 48.0,
+   "t": 4.7,
+   "feel": 1.4,
+   "hum": 60.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "8",
-     "night_info": "小雨",
-     "night_t": "5",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "day_info": null,
+     "day_t": null,
+     "night_info": "阴",
+     "night_t": "4",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "9",
+     "day_t": "8",
      "night_info": "多云",
-     "night_t": "4",
+     "night_t": "5",
      "wind_d": "西风",
      "wind_p": "微风"
     },
@@ -2500,9 +2500,9 @@
      "date": "2027-01-03",
      "day_info": "多云",
      "day_t": "9",
-     "night_info": "多云",
-     "night_t": "5",
-     "wind_d": "西风",
+     "night_info": "阴",
+     "night_t": "6",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
@@ -2546,46 +2546,46 @@
   {
    "n": "巫溪县",
    "st": "巫溪",
-   "t": 7.4,
-   "feel": 6.3,
-   "hum": 63.0,
+   "t": 6.6,
+   "feel": 5.0,
+   "hum": 65.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
+   "wind_d": "东北风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "11",
-     "night_info": "小雨",
+     "day_info": null,
+     "day_t": null,
+     "night_info": "阴",
      "night_t": "4",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "11",
+     "day_t": "9",
      "night_info": "多云",
-     "night_t": "3",
-     "wind_d": "西南风",
+     "night_t": "4",
+     "wind_d": "西北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
-     "night_info": "多云",
+     "day_t": "10",
+     "night_info": "阴",
      "night_t": "5",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-04",
-     "day_info": "多云",
-     "day_t": "11",
+     "day_info": "阴",
+     "day_t": "12",
      "night_info": "阴",
      "night_t": "4",
      "wind_d": "西南风",
@@ -2623,45 +2623,45 @@
   {
    "n": "石柱土家族自治县",
    "st": "石柱",
-   "t": 7.0,
-   "feel": 5.4,
-   "hum": 71.0,
+   "t": 5.7,
+   "feel": 3.3,
+   "hum": 60.0,
    "info": null,
    "rain": 0.0,
    "wind_d": "东南风",
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "5",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "小雨",
-     "day_t": "6",
+     "day_t": "7",
      "night_info": "阴",
-     "night_t": "4",
-     "wind_d": "西南风",
-     "wind_p": "微风"
-    },
-    {
-     "date": "2027-01-03",
-     "day_info": "阴",
-     "day_t": "10",
-     "night_info": "小雨",
      "night_t": "3",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
+     "date": "2027-01-03",
+     "day_info": "多云",
+     "day_t": "9",
+     "night_info": "小雨",
+     "night_t": "4",
+     "wind_d": "西风",
+     "wind_p": "微风"
+    },
+    {
      "date": "2027-01-04",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "7",
      "night_info": "小雨",
      "night_t": "5",
@@ -2670,9 +2670,9 @@
     },
     {
      "date": "2027-01-05",
-     "day_info": "阴",
+     "day_info": "小雨",
      "day_t": "8",
-     "night_info": "多云",
+     "night_info": "阴",
      "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -2700,39 +2700,39 @@
   {
    "n": "秀山土家族苗族自治县",
    "st": "秀山",
-   "t": 6.2,
-   "feel": 1.6,
-   "hum": 43.0,
+   "t": 5.3,
+   "feel": 1.9,
+   "hum": 49.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
-   "wind_p": "3级",
-   "pub": "2027-01-01 11:20",
+   "wind_d": "东北风",
+   "wind_p": "微风",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "8",
+     "day_info": null,
+     "day_t": null,
      "night_info": "阴",
-     "night_t": "5",
-     "wind_d": "东风",
-     "wind_p": "微风"
+     "night_t": "3",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "8",
-     "night_info": "多云",
-     "night_t": "3",
-     "wind_d": "西南风",
+     "day_t": "6",
+     "night_info": "阴",
+     "night_t": "2",
+     "wind_d": "东北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "11",
-     "night_info": "多云",
-     "night_t": "1",
+     "day_t": "10",
+     "night_info": "阴",
+     "night_t": "4",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -2742,7 +2742,7 @@
      "day_t": "7",
      "night_info": "阴",
      "night_t": "3",
-     "wind_d": "南风",
+     "wind_d": "西南风",
      "wind_p": "微风"
     },
     {
@@ -2777,39 +2777,39 @@
   {
    "n": "酉阳土家族苗族自治县",
    "st": "酉阳",
-   "t": 3.6,
-   "feel": -1.2,
-   "hum": 51.0,
+   "t": 2.6,
+   "feel": -0.4,
+   "hum": 58.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "东南风",
-   "wind_p": "3级",
-   "pub": "2027-01-01 11:20",
+   "wind_d": "东北风",
+   "wind_p": "微风",
+   "pub": "2027-01-01 20:25",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "6",
+     "day_info": null,
+     "day_t": null,
      "night_info": "阴",
-     "night_t": "3",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "night_t": "2",
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
-     "day_t": "6",
-     "night_info": "多云",
+     "day_t": "5",
+     "night_info": "阴",
      "night_t": "2",
-     "wind_d": "西南风",
+     "wind_d": "西风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "9",
-     "night_info": "多云",
-     "night_t": "1",
+     "day_t": "7",
+     "night_info": "阴",
+     "night_t": "3",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -2854,39 +2854,39 @@
   {
    "n": "彭水苗族土家族自治县",
    "st": "彭水",
-   "t": 9.2,
-   "feel": 7.4,
-   "hum": 51.0,
+   "t": 7.5,
+   "feel": 6.5,
+   "hum": 62.0,
    "info": null,
    "rain": 0.0,
-   "wind_d": "西北风",
+   "wind_d": null,
    "wind_p": "微风",
-   "pub": "2027-01-01 11:20",
+   "pub": "2027-01-01 20:30",
    "fc": [
     {
      "date": "2027-01-01",
-     "day_info": "阴",
-     "day_t": "11",
+     "day_info": null,
+     "day_t": null,
      "night_info": "小雨",
      "night_t": "7",
-     "wind_d": "东南风",
-     "wind_p": "微风"
+     "wind_d": null,
+     "wind_p": null
     },
     {
      "date": "2027-01-02",
      "day_info": "阴",
      "day_t": "9",
-     "night_info": "阴",
+     "night_info": "小雨",
      "night_t": "6",
-     "wind_d": "西南风",
+     "wind_d": "东北风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-03",
      "day_info": "多云",
-     "day_t": "12",
+     "day_t": "11",
      "night_info": "小雨",
-     "night_t": "6",
+     "night_t": "8",
      "wind_d": "西南风",
      "wind_p": "微风"
     },
@@ -2896,14 +2896,14 @@
      "day_t": "10",
      "night_info": "阴",
      "night_t": "7",
-     "wind_d": "西南风",
+     "wind_d": "南风",
      "wind_p": "微风"
     },
     {
      "date": "2027-01-05",
-     "day_info": "多云",
+     "day_info": "小雨",
      "day_t": "9",
-     "night_info": "多云",
+     "night_info": "小雨",
      "night_t": "7",
      "wind_d": "西南风",
      "wind_p": "微风"
@@ -2931,6 +2931,132 @@
  ],
  "alerts": [
   {
+   "title": "重庆市巴南区气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 20:40",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "巴南区",
+   "city_level": "区县气象台",
+   "detail": "巴南区气象台2027年1月1日20时40分继续发布“大雾黄色预警信号”，预计1月1日23:00-2日11:00，我区所有镇街可能出现能见度小于500米的雾，局地能见度小于200米，请注意防范大雾天气可能造成的影响。"
+  },
+  {
+   "title": "重庆市县城口县气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 20:30",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "城口县",
+   "city_level": "区县气象台",
+   "detail": "城口县气象台2027年1月1日20时30分发布“道路结冰黄色预警信号”，预计1月1日20:30-2日8:30，修齐、治平、厚坪、河鱼、高观、岚天、东安、复兴、北屏、巴山、坪坝、龙田、沿河、葛城、高楠、左岚、咸宜、鸡鸣、周溪、蓼子、高燕、庙坝、明通、明中、双河等25个乡镇（街道），海拔1000米以上地区路表温度将低于0℃，可能出现对交通有影响的道路结冰，注意加强防范。"
+  },
+  {
+   "title": "重庆市开州区气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 20:24",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "开州区",
+   "city_level": "区县气象台",
+   "detail": "开州区气象台2027年1月1日20时30分发布“大雾黄色预警信号”，预计1月1日23:00-2日11:00，云枫、汉丰、文峰、丰乐、镇东、正安、赵家、白鹤、厚坝、金峰、渠口、长沙、南门、岳溪、五通、巫山、铁桥、临江、竹溪、南雅、义和、中和、九龙山、大德、三汇口、天和等乡镇（街道），可能出现能见度小于500米的雾，平坝河谷地区局地能见度小于200米，请注意防范。"
+  },
+  {
+   "title": "重庆市南川区气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 20:11",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "南川区",
+   "city_level": "区县气象台",
+   "detail": "南川区气象台2027年1月1日20时00分发布“道路结冰黄色预警信号”，预计1月2日00:00-12:00，金佛山景区以及南城、三泉、水江、山王坪、大有、头渡、金山、合溪等镇街，海拔1200米以上地区表温度低于0℃，可能出现对交通有影响的道路结冰，请注意防范。"
+  },
+  {
+   "title": "重庆市县丰都县气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 19:41",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "丰都县",
+   "city_level": "区县气象台",
+   "detail": "丰都县气象台2027年1月1日19时40分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，仙女湖、南天湖、暨龙、都督、武平、太平坝等6个乡镇，海拔1200米以上山区路表温度将低于0℃，可能出现对交通有影响的道路结冰，请注意防范。"
+  },
+  {
+   "title": "重庆市县巫山县气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 19:22",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "巫山县",
+   "city_level": "区县气象台",
+   "detail": "巫山县气象台2027年1月1日19时20分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，邓家、红椿、竹贤、三溪、笃坪、当阳、官阳、大昌、龙溪、福田、骡坪、官渡、建平、曲尺、庙宇等15个乡镇海拔1000米以上地区路表温度将低于0℃，可能出现对交通有影响的道路结冰，请注意加强防范。"
+  },
+  {
+   "title": "重庆市涪陵区气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 18:56",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "涪陵区",
+   "city_level": "区县气象台",
+   "detail": "涪陵区气象台2027年1月1日18时50分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，同乐、马武、青羊、荔枝、白涛、武陵山、大木、焦石等8个镇街，海拔1000米以上地区，当路表温度低于0℃，出现降水，可能出现对交通有影响的道路结冰。"
+  },
+  {
+   "title": "重庆市梁平区气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 18:45",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "梁平区",
+   "city_level": "区县气象台",
+   "detail": "梁平区气象台2027年1月1日18时40分发布“大雾黄色预警信号”，预计1月1日23:00-2日10:00，曲水、安胜、星桥、合兴、文化、复平、大观、紫照、柏家、石安、金带、蟠龙、双桂、福禄、梁山、礼让、竹山、袁驿、龙胜、明达、龙门、碧山、虎城、新盛、荫平、铁门、屏锦、云龙、和林、回龙、聚奎、仁贤、七星等33个乡镇（街道），可能出现能见度小于500米的雾，局地能见度小于200米，请注意防范。"
+  },
+  {
+   "title": "重庆市县奉节县气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 17:43",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "奉节县",
+   "city_level": "区县气象台",
+   "detail": "奉节县气象台2027年1月1日17时40分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，平安、青莲、竹园、长安、冯坪、兴隆、龙桥、太和、云雾、吐祥、甲高等11个乡镇海拔1000米以上路表温度低于0℃，可能出现对交通有影响的道路结冰，注意加强防范。"
+  },
+  {
+   "title": "重庆市县垫江县气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 17:43",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "垫江县",
+   "city_level": "区县气象台",
+   "detail": "垫江县气象台2027年1月1日17时40分发布“大雾黄色预警信号”，预计2日0:00-11:00，高安、杠家、周嘉、三溪、永安、裴兴、大石、普顺、五洞、太平、桂东、沙坪、曹回、新民、桂阳、桂溪、坪山、包家、白家、鹤游、永平、砚台、澄溪、高峰等24个乡镇（街道），可能出现能见度小于500米的雾，局地小于200米，请注意防范。"
+  },
+  {
+   "title": "重庆市县巫溪县气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 17:30",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "巫溪县",
+   "city_level": "区县气象台",
+   "detail": "巫溪县气象台2027年1月1日17时20分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，红池坝、文峰、尖山、朝阳、天元、田坝等海拔1000米以上地区路表温度将低于0℃，可能出现对交通有较大影响的道路结冰，注意加强防范。"
+  },
+  {
+   "title": "重庆市县忠县气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 17:25",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "忠县",
+   "city_level": "区县气象台",
+   "detail": "忠县气象台2027年1月1日17时20分发布“大雾黄色预警信号”，预计2027年1月1日23:00-2日10:00，涂井、石宝、汝溪、金声、野鹤、磨子、乌杨、石子、白公、复兴、东溪、忠州、黄金、永丰、花桥、三汇、马灌、官坝、金鸡、石黄、兴峰、新生、白石、任家、双桂、拔山、洋渡、善广、新立等29个乡镇（街道），可能出现能见度小于500米的雾，请注意防范。"
+  },
+  {
+   "title": "重庆市两江新区气象台发布大雾黄色预警信号",
+   "time": "2027/01/01 17:08",
+   "type": "大雾",
+   "level": "黄色",
+   "district": "渝北区",
+   "city_level": "区县气象台",
+   "detail": "两江新区气象台2027年1月1日17时00分发布“大雾黄色预警信号”，预计1月1日21:00-2日11:00，两路、石船、双凤桥、王家、古路、木耳、铁山坪、五宝、郭家沱、鱼嘴、复盛、玉峰山、回兴、洛碛、龙兴、礼嘉、翠云、蔡家岗、悦来、双龙湖、仙桃、复兴、施家梁、水土、寸滩、天宫殿、大竹林、金山、鸳鸯、宝圣湖、康美、人和、童家溪、观音桥、大石坝、龙溪、江北城、华新街、龙山、石马河、五里店、龙塔等42个镇街，可能出现能见度小于500米的雾请注意防范。"
+  },
+  {
+   "title": "重庆市开州区气象台发布道路结冰黄色预警信号",
+   "time": "2027/01/01 15:38",
+   "type": "道路结冰",
+   "level": "黄色",
+   "district": "开州区",
+   "city_level": "区县气象台",
+   "detail": "开州区气象台2027年1月1日15时30分发布“道路结冰黄色预警信号”，预计1月1日20:00-2日20:00，雪宝山、满月、关面、大进、谭家、河堰、麻柳等乡镇海拔1000米以上地区，路表温度将低于0℃，可能出现对交通有影响的道路结冰，请注意防范。"
+  },
+  {
    "title": "重庆市长寿区气象台发布大雾黄色预警信号",
    "time": "2027/01/01 10:33",
    "type": "大雾",
@@ -2938,60 +3064,6 @@
    "district": "长寿区",
    "city_level": "区县气象台",
    "detail": "长寿区气象台2027年1月1日10时30分发布“大雾黄色预警信号”，预计1日10:30-22:30，云台、长寿湖、海棠、云集、龙河、八颗、新市、双龙、洪湖、葛兰、万顺、石堰、但渡、菩提、晏家、凤城、江南、渡舟、邻封等19个镇街，将出现能见度小于500米的雾，局地能见度小于200米，请注意防范。"
-  },
-  {
-   "title": "重庆市巴南区气象台发布大雾黄色预警信号",
-   "time": "2027/01/01 08:42",
-   "type": "大雾",
-   "level": "黄色",
-   "district": "巴南区",
-   "city_level": "区县气象台",
-   "detail": "巴南区气象台2027年1月1日8时30分发布“大雾黄色预警信号”，预计1日8:30-20:30，我区所有镇街可能出现能见度小于500米的雾，局地能见度小于200米，请注意防范大雾天气可能造成的影响。"
-  },
-  {
-   "title": "重庆市两江新区气象台发布大雾黄色预警信号",
-   "time": "2027/01/01 08:18",
-   "type": "大雾",
-   "level": "黄色",
-   "district": "渝北区",
-   "city_level": "区县气象台",
-   "detail": "两江新区气象台2027年1月1日8时20分发布“大雾黄色预警信号”，目前我区已出现能见度小于500米的雾，预计1日8:20-13:00，两路、石船、双凤桥、王家、古路、木耳、铁山坪、五宝、郭家沱、鱼嘴、复盛、玉峰山、回兴、洛碛、龙兴、礼嘉、翠云、蔡家岗、悦来、双龙湖、仙桃、复兴、施家梁、水土、寸滩、天宫殿、大竹林、金山、鸳鸯、宝圣湖、康美、人和、童家溪、观音桥、大石坝、龙溪、江北城、华新街、龙山、石马河、五里店、龙塔等42个镇街仍将持续能见度小于500米的雾，局地能见度小于200米，请注意防范。"
-  },
-  {
-   "title": "重庆市开州区气象台发布大雾橙色预警信号",
-   "time": "2027/01/01 08:05",
-   "type": "大雾",
-   "level": "橙色",
-   "district": "开州区",
-   "city_level": "区县气象台",
-   "detail": "开州区气象台2027年1月1日7时50分发布“大雾橙色预警信号”，目前我区已出现能见度小于200米的雾，预计1日8:00-11:00，丰乐、镇东、大德、白鹤、文峰、厚坝、九龙山、竹溪、中和、三汇口、天和、敦好、正安、金峰、汉丰、渠口、云枫、高桥、温泉、白桥、紫水、郭家、麻柳、临江、义和、赵家、南门、南雅、长沙、铁桥、和谦等31个乡镇（街道）仍将持续能见度小于200米的雾，局地能见度小于100米，请注意防范。"
-  },
-  {
-   "title": "重庆市县忠县气象台发布大雾黄色预警信号",
-   "time": "2027/01/01 06:53",
-   "type": "大雾",
-   "level": "黄色",
-   "district": "忠县",
-   "city_level": "区县气象台",
-   "detail": "忠县气象台2027年1月1日6时40分发布“大雾黄色预警信号”，目前我县已出现能见度小于500米的雾，预计1日6:50-10:50，涂井、石宝、汝溪、金声、野鹤、磨子、乌杨、石子、白公、复兴、东溪、忠州、黄金、永丰、花桥、三汇、马灌、官坝、金鸡、石黄、兴峰、新生、白石、任家、双桂、拔山、洋渡、善广、新立等29个乡镇（街道）仍将持续能见度小于500米的雾，局地能见度小于200米，请注意防范。"
-  },
-  {
-   "title": "重庆市县丰都县气象台发布大雾黄色预警信号",
-   "time": "2027/01/01 06:30",
-   "type": "大雾",
-   "level": "黄色",
-   "district": "丰都县",
-   "city_level": "区县气象台",
-   "detail": "丰都县气象台2027年1月1日6时30分发布“大雾黄色预警信号”，预计1日6:30-12:00，双路、龙孔、江池、兴义、十直、高家、太平坝、暨龙、都督、武平、南天湖、三建、龙河、栗子、兴龙、保合、仁沙、三元、双龙、青龙、许明寺、董家、仙女湖、包鸾、三合、湛普、虎威、名山、社坛、树人等30个乡镇（街道），可能出现能见度小于500米的雾，局地能见度小于200米，请注意防范。"
-  },
-  {
-   "title": "重庆市綦江区气象台发布大雾黄色预警信号",
-   "time": "2027/01/01 06:29",
-   "type": "大雾",
-   "level": "黄色",
-   "district": "綦江区",
-   "city_level": "区县气象台",
-   "detail": "綦江区气象台2027年1月1日6时20分发布“大雾黄色预警信号”，预计1日6:30-12:00，横山、扶欢、三角、石角、安稳、永城、隆盛、中峰、永新、古南、新盛、三江、文龙、通惠、东溪、石壕、赶水、打通、丁山、郭扶、篆塘等21个镇街，可能出现能见度小于500米的雾，局地能见度小于200米，请注意防范。"
   }
  ],
  "sources": [
